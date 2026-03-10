@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="PL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      #wynik {
+        font-size: 150%;
+        border: 1px black solid;
+        width: 300px;
+        text-align: center;
+        background-color: rgba(128, 128, 128, 0.419);
+        box-shadow: 5px 5px 6px black;
+        border-radius: 5px 0px 5px 0px;
+      }
+    </style>
+  </head>
+  <body onload="marka()">
+    <p id="wynik"></p>
+    <script>
+      let con = document.getElementById("wynik");
+      let gitary = [
+        "Harley Benton",
+        "Ibanez",
+        "Jackson",
+        "Squier",
+        "ESP",
+        "PRS",
+        "Fender",
+        "Gibson",
+        "Yamaha",
+        "Mayones Guitars",
+      ];
+      function marka() {
+        for (let i = 0; i < gitary.length; i++) {
+          con.innerHTML += `${[i+1]}.${gitary[i]}<br>`;
+        }
+      }
+    </script>
+  </body>
+</html>
+
+
+
